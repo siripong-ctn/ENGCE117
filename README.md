@@ -1,4 +1,5 @@
-# ENGCE117 - Computer Programming for Computer Engineer
+# ENGCE117
+Computer Programming for Computer Engineer
 
 ## ติดตั้ง C Compiler
 แนะนำให้ติดตั้ง **MinGW-w64** หรือ **MSYS2** ซึ่งมี GCC Compiler
